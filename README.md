@@ -1,4 +1,4 @@
-# Nmap Analytics Dashboard V2.0
+# Nmap Analytics Studio V3.0
 
 An upgraded Streamlit app for analyzing saved, authorized Nmap output only. It does not scan networks or perform external lookups.
 
@@ -22,3 +22,9 @@ An upgraded Streamlit app for analyzing saved, authorized Nmap output only. It d
 - Rule-based watch-list notes, not verified vulnerabilities or a security score.
 - CSV, JSON and PDF exports. PDF max 2,000 rows; unusually long fields shortened in PDF only.
 - Fictional demo data; no authentication or persistent database. Avoid sensitive data on public hosting. An old CLI invocation is not included in this deployment package; keep the original CLI project as a backup.
+
+## V3.0 additions
+- Premium light theme, gradient header, animated cards, hover effects, and reduced-motion support.
+- Demo mode opens by default; real uploads remain optional and require permission.
+- Protocol/state breakdown, host summary CSV, file fingerprint, data quality checks, and plain-text summary export.
+- Existing report limits and offline-only analysis are unchanged.
