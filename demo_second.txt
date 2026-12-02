@@ -1,0 +1,12 @@
+Nmap scan report for demo-one (192.0.2.10)
+PORT STATE SERVICE VERSION
+22/tcp open ssh Demo SSH
+80/tcp closed http
+443/tcp open https Demo HTTPS
+53/udp filtered domain
+Nmap scan report for demo-two (192.0.2.20)
+PORT STATE SERVICE VERSION
+21/tcp closed ftp
+80/tcp open http Demo HTTP
+443/tcp open https Demo HTTPS
+22/tcp filtered ssh
